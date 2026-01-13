@@ -1,0 +1,2 @@
+We are seeking a Software Engineer with experience in Python, API integration, and cloud-based systems.
+The ideal candidate has experience with backend development, data processing, and scalable software design.
